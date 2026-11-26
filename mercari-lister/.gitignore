@@ -1,0 +1,3 @@
+# 商品写真と生成結果は個人のデータなので Git に入れない
+items/
+seller_profile.txt
